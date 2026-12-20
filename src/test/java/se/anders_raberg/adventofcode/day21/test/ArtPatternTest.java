@@ -1,19 +1,19 @@
 package se.anders_raberg.adventofcode.day21.test;
 
-import static org.junit.Assert.assertArrayEquals;
-import static org.junit.Assert.assertEquals;
 
-import org.junit.Before;
-import org.junit.Test;
 
+
+
+
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Test;
 import se.anders_raberg.adventofcode.day21.ArtPattern;
+
+import static org.junit.jupiter.api.Assertions.assertArrayEquals;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
 public class ArtPatternTest {
 
-    @Before
-    public void setUp() {
-    }
-    
     @Test
     public void testGetRotated3x3() {
         String[][] startPattern = {
