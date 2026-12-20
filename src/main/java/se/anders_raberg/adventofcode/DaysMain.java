@@ -51,7 +51,7 @@ import se.anders_raberg.adventofcode.day9.Day9a;
 import se.anders_raberg.adventofcode.day9.Day9b;
 
 public class DaysMain {
-    private static final String INPUT_PATH = System.getProperty("se.anders_raberg.adventofcode.inputFilePath");
+    private static final String INPUT_PATH = "./";
 
     public static void main(String[] args) throws IOException, InterruptedException {
         Day1a.run(INPUT_PATH);
